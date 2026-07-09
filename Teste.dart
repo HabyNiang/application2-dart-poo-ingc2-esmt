@@ -43,4 +43,5 @@
 
 // widget MaterialApp est un widget qui permet de créer une application Flutter avec un thème Material Design
 
-// 
+//  singleChildScrollView est un widget qui permet de créer une zone de défilement pour un seul enfant, 
+//utile lorsque le contenu dépasse la taille de l'écran.

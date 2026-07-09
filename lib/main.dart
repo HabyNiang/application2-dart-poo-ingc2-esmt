@@ -15,6 +15,7 @@ class MonApplication extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      debugShowCheckedModeBanner: false,
       title: "Premiere application Flutter",
       home: PageAccueil(),
       routes: {
@@ -22,6 +23,7 @@ class MonApplication extends StatelessWidget {
         "/profile": (context) => PageProfile(),
         "/parametres": (context) => PageParametres(),
       },
+      
       onUnknownRoute:(context) => MaterialPageRoute(
         builder: (context) => PageAccueil(),
       ),
